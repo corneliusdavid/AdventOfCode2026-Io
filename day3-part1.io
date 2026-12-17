@@ -1,10 +1,6 @@
 # Day 3, Part 1 — paste your puzzle input between the triple quotes below
 input := """
-#####
-#####
-#####
-#####
-#####
+PASTE YOUR INPUT HERE
 """
 
 treeGrid := input split("\n") map(strip) select(size > 0)
